@@ -1,0 +1,48 @@
+/* Custom styles for react-slick carousel */
+
+.slick-dots li button:before {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #60a5fa;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: #60a5fa;
+  font-size: 24px;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 10;
+}
+
+.slick-prev {
+  left: -40px;
+}
+
+.slick-next {
+  right: -40px;
+}
+
+@media (max-width: 768px) {
+  .slick-prev {
+    left: 10px;
+  }
+  
+  .slick-next {
+    right: 10px;
+  }
+}
+
+/* Smooth transitions */
+.slick-slide {
+  transition: all 0.3s ease;
+}
+
+.slick-slide > div {
+  padding: 0 10px;
+}

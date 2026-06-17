@@ -1,0 +1,270 @@
+{
+  "business": {
+    "name": "Litien Pharmacy",
+    "tagline": "Your Trusted Community Pharmacy in Soshanguve",
+    "description": "Professional healthcare advice, prescription services, wellness support, and quality pharmaceutical care for your family.",
+    "phone": "+27 12 799 9999",
+    "whatsapp": "+27 12 799 9999",
+    "email": "info@litienpharmacy.co.za",
+    "address": {
+      "street": "Shop 3A, Southview Shopping Centre",
+      "address2": "6761 Pisolite St, Klipfontein",
+      "city": "Soshanguve",
+      "postalCode": "0152",
+      "country": "South Africa"
+    },
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.123!2d28.123!3d-25.456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI3JzIxLjYiUyAyOMKwMDcnMjIuOCJF!5e0!3m2!1sen!2sza!4v1234567890",
+    "googleMapsLink": "https://goo.gl/maps/example"
+  },
+  "hours": [
+    {
+      "day": "Monday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Tuesday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Wednesday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Thursday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Friday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Saturday",
+      "hours": "9:00 AM – 6:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Sunday",
+      "hours": "9:00 AM – 4:00 PM",
+      "isOpen": true
+    }
+  ],
+  "attributes": [
+    {
+      "icon": "award",
+      "label": "Women-Owned Business"
+    },
+    {
+      "icon": "users",
+      "label": "Walk-ins Welcome"
+    },
+    {
+      "icon": "parking-circle",
+      "label": "Free Parking"
+    },
+    {
+      "icon": "map-pin",
+      "label": "Convenient Location"
+    }
+  ],
+  "rating": {
+    "overall": 4.8,
+    "count": 127,
+    "breakdown": {
+      "5": 98,
+      "4": 21,
+      "3": 5,
+      "2": 2,
+      "1": 1
+    }
+  },
+  "reviews": [
+    {
+      "id": 1,
+      "author": "Thandi Mabaso",
+      "rating": 5,
+      "date": "2026-06-10",
+      "text": "Excellent service! The pharmacist took time to explain my chronic medication and answered all my questions. Very professional and caring. I won't go anywhere else.",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "author": "Johannes Khumalo",
+      "rating": 5,
+      "date": "2026-06-05",
+      "text": "Best pharmacy in Soshanguve! Quick service, friendly staff, and they always have my medications in stock. The WhatsApp ordering makes life so easy.",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "author": "Nomsa Dlamini",
+      "rating": 5,
+      "date": "2026-05-28",
+      "text": "I love this pharmacy. They're always helpful and patient with my elderly mother. The staff really cares about the community. Highly recommend!",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "author": "Sipho Mokoena",
+      "rating": 4,
+      "date": "2026-05-20",
+      "text": "Great pharmacy with knowledgeable staff. Sometimes gets busy but the service is always worth the wait. Free parking is a huge plus!",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "author": "Lerato Mahlangu",
+      "rating": 5,
+      "date": "2026-05-15",
+      "text": "Professional service every time. The pharmacist helped me choose the right vitamins for my family. Clean store and convenient location in the shopping centre.",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "author": "David Maluleke",
+      "rating": 5,
+      "date": "2026-05-08",
+      "text": "Outstanding service! They helped me with travel vaccines and gave great advice for my trip abroad. Very knowledgeable team.",
+      "verified": true
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "icon": "smartphone",
+      "title": "Easy Click & Collect for WhatsApp Orders",
+      "description": "Order your medication via WhatsApp and collect at your convenience. Quick, easy, and contactless service.",
+      "highlights": ["WhatsApp ordering", "Fast preparation", "Contactless collection"]
+    },
+    {
+      "id": 2,
+      "icon": "pill",
+      "title": "Chronic Medication Management",
+      "description": "Expert support for managing chronic conditions. We ensure you never run out of essential medications.",
+      "highlights": ["Monthly refills", "Medication reviews", "Adherence support"]
+    },
+    {
+      "id": 3,
+      "icon": "heart-pulse",
+      "title": "Wellness & Nutrition Advice",
+      "description": "Professional guidance on vitamins, supplements, and nutrition for optimal health and wellbeing.",
+      "highlights": ["Nutritional counseling", "Supplement selection", "Health screenings"]
+    },
+    {
+      "id": 4,
+      "icon": "shield-check",
+      "title": "Family Planning & Contraception Advice",
+      "description": "Confidential, professional advice on family planning options and contraceptive methods.",
+      "highlights": ["Private consultations", "All contraceptive options", "Emergency contraception"]
+    },
+    {
+      "id": 5,
+      "icon": "plane",
+      "title": "Travel Health Advice",
+      "description": "Comprehensive travel health services including vaccinations and medication for safe travels.",
+      "highlights": ["Travel vaccinations", "Malaria prophylaxis", "Travel health kits"]
+    },
+    {
+      "id": 6,
+      "icon": "stethoscope",
+      "title": "Minor Ailment Advice",
+      "description": "Expert advice and treatment for common ailments without needing a doctor's appointment.",
+      "highlights": ["Quick consultations", "OTC recommendations", "Symptom assessment"]
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "icon": "graduation-cap",
+      "title": "Experienced Pharmacy Team",
+      "description": "Qualified pharmacists with years of experience in healthcare"
+    },
+    {
+      "icon": "map-pin",
+      "title": "Convenient Location",
+      "description": "Easy to find in Southview Shopping Centre"
+    },
+    {
+      "icon": "zap",
+      "title": "Quick Service",
+      "description": "Fast prescription processing and efficient service"
+    },
+    {
+      "icon": "credit-card",
+      "title": "Flexible Payments",
+      "description": "Accept cards, cash, and mobile payments"
+    },
+    {
+      "icon": "heart",
+      "title": "Community Focused",
+      "description": "Dedicated to serving our local community with care"
+    },
+    {
+      "icon": "parking-circle",
+      "title": "Free Parking",
+      "description": "Ample free parking available at shopping centre"
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Do you accept walk-ins?",
+      "answer": "Yes! Walk-ins are always welcome. Our friendly team is ready to assist you with your pharmaceutical needs without an appointment."
+    },
+    {
+      "id": 2,
+      "question": "Can I order medication via WhatsApp?",
+      "answer": "Absolutely! You can send your prescription or medication request via WhatsApp to +27 12 799 9999. We'll prepare your order and notify you when it's ready for collection."
+    },
+    {
+      "id": 3,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept credit cards, debit cards, cash, and NFC mobile payments (tap to pay). We make it convenient for you to pay however you prefer."
+    },
+    {
+      "id": 4,
+      "question": "Do you offer chronic medication support?",
+      "answer": "Yes, we provide comprehensive chronic medication management. We'll help ensure you never run out of your essential medications and offer medication reviews and adherence support."
+    },
+    {
+      "id": 5,
+      "question": "What are your operating hours?",
+      "answer": "We're open Monday to Saturday from 9:00 AM to 6:00 PM, and Sundays from 9:00 AM to 4:00 PM. We're here when you need us!"
+    },
+    {
+      "id": 6,
+      "question": "Is parking available?",
+      "answer": "Yes! Free parking is available at Southview Shopping Centre. You'll find convenient parking right near our pharmacy."
+    },
+    {
+      "id": 7,
+      "question": "Do you provide travel health services?",
+      "answer": "Yes, we offer comprehensive travel health advice, vaccinations, and malaria prophylaxis. Speak to our pharmacist about your travel plans."
+    },
+    {
+      "id": 8,
+      "question": "Can I get advice without a prescription?",
+      "answer": "Certainly! Our pharmacists are available to provide professional advice on minor ailments, over-the-counter medications, vitamins, and general health questions."
+    }
+  ],
+  "socials": [
+    {
+      "platform": "facebook",
+      "url": "https://facebook.com/litienpharmacy",
+      "icon": "facebook"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://instagram.com/litienpharmacy",
+      "icon": "instagram"
+    },
+    {
+      "platform": "twitter",
+      "url": "https://twitter.com/litienpharmacy",
+      "icon": "twitter"
+    }
+  ]
+}
